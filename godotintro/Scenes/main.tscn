@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://b54wbn2t1k0gs"]
+
+[ext_resource type="Script" path="res://Scripts/greetings_label.gd" id="1_61x2h"]
+
+[node name="Main" type="Node2D"]
+
+[node name="GreetingsLabel" type="Label" parent="."]
+offset_left = 1.0
+offset_top = 5.0
+offset_right = 206.0
+offset_bottom = 51.0
+text = "Hello World"
+script = ExtResource("1_61x2h")
